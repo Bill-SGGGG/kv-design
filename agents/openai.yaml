@@ -1,0 +1,4 @@
+interface:
+  display_name: "KV设计"
+  short_description: "给出素材、文案和日本或美国项目，由网页版 GPT 主审并交付三张高清 KV"
+  default_prompt: "用 $kv-design 按我提供的素材、文案和项目市场完成三款 KV，默认只交付 1920 × 1080 的 PNG 成稿。"
